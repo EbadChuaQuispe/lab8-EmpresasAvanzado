@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Lab07-EbadChuaQuispe.props" />
+</Project>
